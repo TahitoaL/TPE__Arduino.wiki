@@ -2,7 +2,8 @@
 
 Le système se configure de la manière suivante:
 
-* indiquer le rayon de la roue du vélo en cm: 
+* indiquer le rayon de la roue du vélo en cm :  (_sera bientôt modifié_)
+
 ```C++
 const float diametreRoue = 31.85;
 ```
